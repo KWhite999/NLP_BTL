@@ -1,0 +1,542 @@
+[
+  {
+    "comment": "màu sắc:hồng vải ổn so với giá tiền, có điều hơi nóng, phần tay áo có vẻ hơi dài, nma nói chung nên mua vì áo xinh",
+    "n_errors": 4,
+    "true": {
+      "Material": 2,
+      "Design": 2,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "màu sắc:đen, trắng, xanh, đỏ, vàng,… chất liệu:cotton đúng với mô tả:đúng với phần mô tả ạ áo bên ngoài nhìn đẹp, rõ nét lắm, cam mình bị mờ thôi ạ chất vải không bị nóng công nhận shop phục vụ kém : nhắn tin hay huỷ hàng đều không có người đáp ứng",
+    "n_errors": 4,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 0,
+      "Service": 3,
+      "General": 1
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 0,
+      "Service": 1,
+      "General": 0
+    }
+  },
+  {
+    "comment": "mặc ổn. mua 1 tặng 1 quần short thể thao tính ra 1 cái 80k. mặc mát thoải mái, vận động dễ",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "áo 27k, rẻ, mỏng, chủ thừa nhiều, mực in nổi không nét. nói chung chỉ có ưu điểm là rẻ. mua lần cho biết. hình ảnh mang tính chất nhận xu",
+    "n_errors": 3,
+    "true": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 1,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "hàng chất mát, đẹp trong tầm giá. size xxl 80kg mặc vừa, không rộng. màu xanh pastel đậm hơn hình. ủng hộ shop 5 sao.",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 1,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "chất vải đẹp. mua với giá như này cảm thấy thoả mãn nhìn video với ảnh khác nhau là do máy nhưng chuẩn màu nhé",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 0,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "đúng với mô tả:ok chất liệu:cx được màu sắc:đúng mk m53 52c mặc thấy bth nếu cho mk chọn lại thì mk sẽ chọn size l",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 2,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 2,
+      "Design": 0,
+      "Price": 0,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "chất liệu:vải giao nhanh, áo đẹp, cổ áo nhỏ không bị rộng, mang hơi nóng chút, giá rẻ",
+    "n_errors": 3,
+    "true": {
+      "Material": 2,
+      "Design": 2,
+      "Price": 1,
+      "Service": 1,
+      "General": 1
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 1,
+      "Service": 1,
+      "General": 0
+    }
+  },
+  {
+    "comment": "nhầm màu nhưng không sao",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 0,
+      "Price": 0,
+      "Service": 0,
+      "General": 2
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 2,
+      "General": 0
+    }
+  },
+  {
+    "comment": "màu sắc:đen chất liệu:mỏng đúng với mô tả:chữ hơi khác hình minh hoạ",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 0,
+      "Service": 0,
+      "General": 3
+    }
+  },
+  {
+    "comment": "đúng với mô tả:98% màu sắc:đen size l chất liệu:vải co giãn chọn size hơi nhầm nhưng vẫn mặc vừa, áo đẹp, mặc vẫn vừa, xem live giá chỉ 108k, quá rẻ!",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 0,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "chất liệu:cũng được màu sắc:hơi vàng đúng với mô tả:đc áo cũng đẹp nhưng hơi vàng nhé mọi ng hình in thì đẹp cực á với giá tiền thì mik không đòi hỏi nhiều nè mặc lên dáng cũng rất đẹp,hình ảnh sau mang tính chất nhận xu hihi",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 2,
+      "Design": 1,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "màu sắc:be đúng với mô tả:đúng, size lệch chất liệu:vải xịn áo giặt bth bằng tay , ngâm nc xả vẫn bị dính màu từ hình vẽ lên trên cổ áo, mặt lưng, mặt trước :))) này shop không tư vấn",
+    "n_errors": 3,
+    "true": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 0,
+      "Service": 3,
+      "General": 0
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "chất liệu:mịn dẻo co dãn mạnh màu sắc:đẹp y hình đúng với mô tả:hàng đúng mẫu và màu giống clip nhạn hàng nhanh , vải áo và quần đẹp mát mịn co dãn lần đầu mua , rất ưng và thích ạ . đẹp rẻ chất lượng",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 1,
+      "Service": 1,
+      "General": 1
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 0,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "giao đúng số lượng vải hơi mỏng nói chung tiền nào của đó",
+    "n_errors": 3,
+    "true": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 0,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 2,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "chất liệu:vai màu sắc:den đúng với mô tả:dung tay áo hơi ngắn, chất áo ổn với giá này nên không đòi hỏi gì nhiều",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 3,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 2,
+      "Design": 3,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "rất hài lòng với chất lượng của shop này, đồ rẻ ơi là rẻ, áo dáng chuẩn, 1m75, 72kg mặt xl vừa khích, tôn dáng, ai có bụng tăng thêm 1 size",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 1,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "đúng với mô tả:cũng được á màu sắc:màu đen đúng yêu cầu chất liệu:được mua thì áo vừa với mình nhưng từ 55 kí trở lên chắc hơi nhỏ á",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 2,
+      "Price": 0,
+      "Service": 0,
+      "General": 2
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "chất áo mặc mát nhưng cái bọc áo nhàu nát và áo bên trong không được gấp gọn gàng, nhìn như kiểu áo cũ ấy :)",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 0,
+      "Service": 3,
+      "General": 0
+    },
+    "pred": {
+      "Material": 2,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "màu sắc:đen đúng với mô tả:chưa hẳn chất liệu:vải mua mặc hè vì vải khá mỏng, nhưng cũng ổn, hình in xấu vì bị mốc và hơi nhỏ . shop bỏ vào túi zip, đóng gói sơ xài ,khuyên mọi người đợi săn giá rẻ",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 3,
+      "Price": 0,
+      "Service": 3,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 1,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "shop cbi và giao hàng nhanh nma màu hơi không ưng xíu áo châdt đẹp mát",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 3,
+      "Price": 0,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 2,
+      "Design": 0,
+      "Price": 0,
+      "Service": 1,
+      "General": 1
+    }
+  },
+  {
+    "comment": "đúng với mô tả:mỏng dễ lộ đồ trong màu sắc:áo cotton khô màu trắng viền đỏ đen chất liệu:cotton khô áo from đẹp mỗi tội hơi mỏng ,dễ lộ nhưng khâu đóng gói tốt .ưng",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 0,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "áo đẹp so với giá tiền như này thì siêu rẻ rồi những áo rẻ tiền như này chỉ nên mua màu đen thôi nha vì nó mỏng không bị lộ chứ mua màu trắng mặc là thấy vải nó mỏng tèo luôn ý",
+    "n_errors": 3,
+    "true": {
+      "Material": 2,
+      "Design": 0,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "màu sắc:trắng đúng với mô tả:đúng chất liệu:vải thung mỏng mình 1m68 50kg áo mặc vừa người , không phù hợp với những bạn thích mặc đồ rộng , áo khá mỏng có mua thì mấy bạn chọn màu đen để không bị lộ nhiều nha với số tiền bỏ ra thì mình thấy áo như vậy là ổn lắm luôn",
+    "n_errors": 3,
+    "true": {
+      "Material": 2,
+      "Design": 2,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 2,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "màu sắc:hồng đúng với mô tả:đúng chất liệu:cotton hàng đúng với hình vải ổn phù hợp với giá tiền trên hình màu hơi nhạt nhưng ở ngoài màu giống hình của shop",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 0,
+      "Price": 1,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    }
+  },
+  {
+    "comment": "chất liệu:chất pollo màu sắc:màu kem đúng với mô tả:10/10 cái áo có mấy chục ngàn mà xịn lắm nhé nên mua nha mọi người",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 0,
+      "Price": 1,
+      "Service": 0,
+      "General": 1
+    },
+    "pred": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 0,
+      "Service": 0,
+      "General": 1
+    }
+  },
+  {
+    "comment": "chất lượng sản phẩm tốt shop rất nhiệt tình hổ trợ giao hàng nhanh sẽ ủng hộ thêm nữa áo đẹp lắm vừa vặn vãi tốt",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 1,
+      "Price": 0,
+      "Service": 1,
+      "General": 0
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 0,
+      "Price": 0,
+      "Service": 1,
+      "General": 1
+    }
+  },
+  {
+    "comment": "chất liệu:vải màu sắc:trắng đúng với mô tả:k vải thì không đến nỗi nhma cái hình hoa nó lạ lắm tiền nào của lấy nhe",
+    "n_errors": 3,
+    "true": {
+      "Material": 1,
+      "Design": 2,
+      "Price": 2,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 3,
+      "Price": 2,
+      "Service": 0,
+      "General": 3
+    }
+  },
+  {
+    "comment": "giao hàng hơi lâu. cảm nhận vãi cũng ok. shop tư vấn size chuẩn. sẽ ủng hộ",
+    "n_errors": 3,
+    "true": {
+      "Material": 2,
+      "Design": 0,
+      "Price": 0,
+      "Service": 2,
+      "General": 0
+    },
+    "pred": {
+      "Material": 0,
+      "Design": 1,
+      "Price": 0,
+      "Service": 3,
+      "General": 0
+    }
+  },
+  {
+    "comment": "đúng với mô tả:chữ không nổi như trên ảnh",
+    "n_errors": 3,
+    "true": {
+      "Material": 0,
+      "Design": 3,
+      "Price": 0,
+      "Service": 0,
+      "General": 0
+    },
+    "pred": {
+      "Material": 3,
+      "Design": 0,
+      "Price": 0,
+      "Service": 0,
+      "General": 3
+    }
+  }
+]

@@ -1,0 +1,5 @@
+phobert-absa-best/
+phobert-absa-best/model.safetensors
+*.pyc
+__pycache__/
+.vscode/
